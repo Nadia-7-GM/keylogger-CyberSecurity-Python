@@ -38,6 +38,8 @@ This project is for educational purposes only. Unauthorized use of keyloggers or
 
 ### Install dependencies:
 pip install -r requirements.txt
+pip install scapy
+pip install paynput
 
 ### Run Network Sniffer:
 cd network-sniffer
